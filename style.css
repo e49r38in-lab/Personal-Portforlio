@@ -1,17 +1,31 @@
-/* 기본 설정 */
+/* 김지현 (Jihyun Kim) 1페이지 포트폴리오 */
 * { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
 body {
     margin: 0;
-    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    font-family: system-ui, -apple-system, 'Segoe UI', 'Malgun Gothic', 'Apple SD Gothic Neo', Roboto, sans-serif;
     background: #f8fafc;
     color: #1e293b;
     line-height: 1.7;
+    word-break: keep-all;
 }
+
 a { color: #2563eb; text-decoration: none; }
 a:hover { color: #1d4ed8; text-decoration: underline; }
 
+code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.9em;
+    background: #f1f5f9;
+    color: #334155;
+    padding: 1px 5px;
+    border-radius: 4px;
+}
+
 /* 헤더 */
-header {
+.site-header {
     background: #fff;
     padding: 14px 20px;
     position: sticky;
@@ -19,7 +33,7 @@ header {
     z-index: 10;
     border-bottom: 1px solid #e2e8f0;
 }
-header .inner {
+.site-header .inner {
     max-width: 900px;
     margin: 0 auto;
     display: flex;
@@ -28,46 +42,25 @@ header .inner {
     justify-content: space-between;
     gap: 12px;
 }
-header strong { font-size: 18px; font-weight: 600; }
-nav a {
+.site-header .brand {
+    color: #0f172a;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+}
+.site-header .brand span {
+    color: #94a3b8;
+    font-size: 13px;
+    font-weight: 500;
+    margin-left: 4px;
+}
+.site-header nav a {
     color: #64748b;
     margin-left: 16px;
     font-size: 14px;
 }
-nav a:hover { color: #0f172a; }
+.site-header nav a:hover { color: #0f172a; text-decoration: none; }
 
-/* 비디오를 감싸는 부모 태그가 있다면 그 태그에 주거나, video 태그 자체에 적용 */
-video {
-    display: block;      /* 인라인을 블록 요소로 변경 */
-    margin: 0 auto;      /* 좌우 여백을 자동으로 해서 가운데 정렬 */
-}
-
-/**/
-h1, h2 ,p {
-    /**/
-}
-.roles-list {
-    list-style: none; /**/
-    padding: 0;
-    margin: 20px 0; /* 위아래 여백 */
-    font-size: 2em; /* 글자 크기 키움 */
-    font-weight: bold;
-    text-align: center; /* 가운데 정렬 */
-    color: #000;
-}
-.roles-list li {
-    margin: 10px 0; /* 각 역할 간의 여백 */
-}
-/* 이모지와 텍스트 간의 간격 (필요시) */
-.roles-list li span {
-    margin-left: 10px;
-}
-
-/* 기존에 하이라이트 효과를 주던 mark 스타일을 제거하거나 흰색으로 설정 */
-mark {
-    background-color: transparent; /* 배경색 투명하게 */
-    color: inherit; /* 글자색 상속 */
-}
 /* 메인 */
 main {
     max-width: 900px;
@@ -75,59 +68,6 @@ main {
     padding: 32px 20px 56px;
 }
 
-p {
-    text-align: center; /* p 태그 전체를 가운데 정렬 */
-}
-
-/* 아이콘들을 감싸고 있는 박스 (컨테이너) */
-.social-links {
-    text-align: center;  /* 내부의 인라인 요소(이미지 등)를 가운데로 정렬 */
-    margin-top: 20px;    /* 위쪽 여백 */
-}
-
-/* social-links 안의 이미지만 크기를 제한합니다 */
-.social-links img {
-    width: 40px;        /* 원하는 크기로 조절 (예: 30px ~ 50px) */
-    height: 40px;       /* width와 같게 설정하여 비율 유지 */
-    margin: 0 10px;     /* 아이콘들 사이의 간격 */
-    cursor: pointer;    /* 마우스를 올렸을 때 손가락 모양으로 변경 */
-}
-
-/* 히어로 섹션 */
-.hero {
-    background: linear-gradient(120deg, #ffffff 0%, #f8fdf9 100%);
-    border-radius: 16px;
-    padding: 28px 32px;
-    display: grid;
-    grid-template-columns: 120px 1fr;
-    gap: 24px;
-    align-items: center;
-    border: 1px solid #e2e8f0;
-    border-left: 4px solid #5c6075;
-    box-shadow: 0 4px 24px rgba(15, 23, 42, 0.06);
-    margin-bottom: 24px;
-}
-.hero img {
-    width: 120px;
-    height: 120px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 3px solid #677386;
-}
-.hero h1 { margin: 0 0 8px; font-size: 28px; color: #0f172a; }
-.hero .tagline { margin: 0; color: #64748b; font-size: 15px; }
-.hero .season {
-    display: inline-block;
-    margin-top: 12px;
-    padding: 4px 12px;
-    background: #ecfdf5;
-    color: #047857;
-    font-size: 12px;
-    font-weight: 500;
-    border-radius: 999px;
-}
-
-/* 섹션 카드 스타일 */
 section {
     background: #fff;
     border-radius: 12px;
@@ -139,32 +79,184 @@ section {
 section h2 {
     margin: 0 0 14px;
     font-size: 20px;
-    font-weight: 600;
+    font-weight: 700;
     color: #0f172a;
     padding-bottom: 10px;
     border-bottom: 1px solid #f1f5f9;
 }
-section p { margin: 0 0 12px; color: #475569; }
 
-/* 리스트 스타일 */
-.skills { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; }
-.skills li { background: #f1f5f9; color: #334155; padding: 6px 14px; border-radius: 6px; font-size: 14px; }
-.skills li.soon { background: #f8fafc; color: #94a3b8; }
+/* 히어로 */
+.hero {
+    background: linear-gradient(120deg, #ffffff 0%, #f8fdf9 100%);
+    border-left: 4px solid #5c6075;
+    padding: 32px 32px 28px;
+}
+.hero .eyebrow {
+    margin: 0 0 6px;
+    color: #64748b;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+}
+.hero h1 {
+    margin: 0 0 8px;
+    font-size: 32px;
+    line-height: 1.3;
+    color: #0f172a;
+    letter-spacing: -0.02em;
+}
+.hero h1 .en {
+    color: #64748b;
+    font-size: 18px;
+    font-weight: 500;
+    margin-left: 6px;
+}
+.hero .tagline {
+    margin: 0 0 12px;
+    color: #334155;
+    font-size: 16px;
+    font-weight: 600;
+}
+.hero .hero-desc {
+    margin: 0 0 16px;
+    color: #475569;
+    font-size: 15px;
+    max-width: 620px;
+}
+.hero-links {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0;
+    margin: 0;
+}
+.hero-links a {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: 1px solid #cbd5e1;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 500;
+    background: #fff;
+}
+.hero-links a:hover {
+    border-color: #2563eb;
+    color: #2563eb;
+    text-decoration: none;
+}
 
-.project-list, .content-list { list-style: none; padding: 0; }
-.project-list li, .content-list li { padding: 16px 0; border-bottom: 1px solid #f1f5f9; }
-.project-list h3, .content-list h3 { margin: 0 0 6px; font-size: 16px; }
-.desc { margin: 0 0 8px; color: #64748b; font-size: 14px; }
-.tags, .meta { font-size: 13px; color: #94a3b8; }
-.badge { background: #f1f5f9; color: #64748b; font-size: 11px; padding: 4px 10px; border-radius: 6px; }
+/* 소개 */
+.facts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+    margin: 16px 0 0;
+    padding: 0;
+}
+.facts div {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 10px 14px;
+}
+.facts dt {
+    color: #94a3b8;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+.facts dd {
+    margin: 0;
+    color: #334155;
+    font-size: 14px;
+}
 
-.contact-list { list-style: none; padding: 0; }
-.contact-list li { padding: 10px 0; border-bottom: 1px solid #f1f5f9; color: #475569; }
+/* 기술 스택 */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.skills li {
+    background: #f1f5f9;
+    color: #334155;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+}
 
-footer { text-align: center; padding: 24px 20px; color: #94a3b8; font-size: 13px; }
+/* 프로젝트 */
+.project {
+    padding: 18px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+.project:first-of-type { padding-top: 4px; }
+.project:last-of-type { border-bottom: none; padding-bottom: 0; }
+.project .project-meta {
+    margin: 0 0 4px;
+    color: #94a3b8;
+    font-size: 13px;
+}
+.project h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    color: #0f172a;
+}
+.project p {
+    margin: 0 0 10px;
+    color: #475569;
+    font-size: 15px;
+}
+.project .highlights {
+    margin: 0 0 10px;
+    padding-left: 18px;
+    color: #475569;
+    font-size: 14px;
+}
+.project .highlights li { margin-bottom: 4px; }
+.project .links {
+    margin: 0;
+    font-size: 14px;
+}
+.project .links .note {
+    color: #94a3b8;
+    font-size: 13px;
+    margin-left: 6px;
+}
+
+/* 연락처 */
+.contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.contact-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #f1f5f9;
+    color: #475569;
+    font-size: 15px;
+}
+.contact-list li:last-child { border-bottom: none; }
+
+/* 푸터 */
+footer {
+    text-align: center;
+    padding: 24px 20px;
+    color: #94a3b8;
+    font-size: 13px;
+}
+footer p { margin: 0; }
 
 /* 반응형 */
 @media (max-width: 560px) {
-    .hero { grid-template-columns: 1fr; text-align: center; }
-    .hero img { margin: 0 auto; }
+    main { padding: 24px 14px 40px; }
+    section, .hero { padding: 20px 18px; }
+    .site-header nav a { margin-left: 0; margin-right: 12px; }
+    .hero h1 { font-size: 26px; }
+    .hero h1 .en { display: block; margin-left: 0; }
 }

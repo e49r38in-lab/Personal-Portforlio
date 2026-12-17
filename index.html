@@ -3,80 +3,159 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ethan Miller | Portfolio</title>
+    <title>김지현 (Jihyun Kim) | Backend Developer</title>
+    <meta name="description" content="Java · Spring Boot 신입 백엔드 개발자 김지현(Jihyun Kim)의 1페이지 포트폴리오입니다.">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header class="top-nav">
-        <div class="header-text">
-            <strong>Ethan Miller</strong>
-            <nav>
-                <a href="#about">About</a>
-                <a href="#skills">Skills</a>
-                <a href="#projects">Projects</a>
-                <a href="Content Analytics/Content_Analytics.html">Content</a>
-                <a href="#contact">Contact</a>
+    <header class="site-header">
+        <div class="inner">
+            <a class="brand" href="#top">김지현 <span>Jihyun Kim</span></a>
+            <nav aria-label="주요 섹션">
+                <a href="#about">소개</a>
+                <a href="#skills">기술</a>
+                <a href="#projects">프로젝트</a>
+                <a href="#contact">연락처</a>
             </nav>
         </div>
     </header>
 
-    <main>
-
-        <video autoplay loop muted playsinline width="200">
-            <source src="my-emoji.webm" type="video/webm">
-            브라우저가 영상을 지원하지 않습니다.
-        </video>
-
-        <!--Producer/Curator section-->
-        <ul class="roles-list">
-            <li>Hi,I'm Ethan Miller🎬</li>
-        </ul>
-
-        <!--highlight sentences-->
-        <p>Just an indie ✨</p> 
-        <p>Building visual and digital experiences.</p>
-            
-        <div class="social-links">
-            <!-- 메일: 클릭하면 메일 앱이 열림 -->
-            <a href="mailto:e49r38in@gmail.com">
-              <img src="Gmail_icon_(2020).svg.webp" alt="Email">
-            </a>
-            
-            <!-- 엑스(X), 깃허브, 인스타, 틱톡: 클릭하면 해당 사이트로 이동 -->
-            <a href="https://x.com/내아이디" target="_blank"><img src="x-icnon.png" alt="X"></a>
-            <a href="https://github.com/e49r38in-lab" target="_blank"><img src="github_icon.png" alt="GitHub"></a>
-            <a href="https://instagram.com/내아이디" target="_blank"><img src="instagram-icon.jpg" alt="Instagram"></a>
-            <a href="https://tiktok.com/@say_oh5" target="_blank"><img src="tiktok-icon.jpg" alt="TikTok"></a>
-          </div>
-
-        <div class="hero">
-            <div>
-                <h1>About</h1>
-                <p class="tagline">Learning HTML, CSS, and JS while building portfolio and content sites.</p>
-                <span class="season">Spring vibe</span>
-            </div>
-        </div>
-
-        <section id="about">
-            <h2>About Me</h2>
-            <p>I'm a student learning web development, building up from small practice projects.</p>
-            <p>My hobbies are coding and creating content (YouTube).<br>
-               I like turning what I learn into websites I can share.</p>
-        </section>
-
-        <section id="skills">
-            <h2>Skills</h2>
-            <ul class="skills">
-                <li>HTML</li>
-                <li>CSS</li>
-                <li class="soon">JavaScript (coming soon)</li>
+    <main id="top">
+        <section class="hero" aria-labelledby="hero-title">
+            <p class="eyebrow">Backend Developer · Busan</p>
+            <h1 id="hero-title">김지현 <span class="en">Jihyun Kim</span></h1>
+            <p class="tagline">Java · Spring Boot · AI Integration — 신입 백엔드 개발자</p>
+            <p class="hero-desc">
+                팀 프로젝트에서 찜 기능, AI 맛집 추천, 매점·공지사항 기능을 맡아 구현했습니다.
+                직접 해낸 일과 배운 것을 사실대로 정리한 포트폴리오입니다.
+            </p>
+            <ul class="hero-links">
+                <li><a href="https://github.com/e49r38in-lab" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                <li><a href="https://gringang.tistory.com" target="_blank" rel="noopener noreferrer">기술 블로그</a></li>
+                <li><a href="mailto:e49r38in@gmail.com">이메일</a></li>
             </ul>
         </section>
 
+        <section id="about" aria-labelledby="about-title">
+            <h2 id="about-title">소개</h2>
+            <p>
+                백엔드 개발자로 취업을 준비하고 있습니다. 학원 팀 프로젝트에서 Spring Boot 기반
+                맛집 서비스의 찜·AI 추천·관리자 기능을, Java 웹 프로젝트에서 매점·공지사항·파일 업로드를 맡았습니다.
+                지금은 정보처리기사와 Java·Spring Boot 기초를 매일 조금씩 공부하고 있습니다.
+            </p>
+            <dl class="facts">
+                <div>
+                    <dt>이름</dt>
+                    <dd>김지현 (Jihyun Kim)</dd>
+                </div>
+                <div>
+                    <dt>지역</dt>
+                    <dd>부산</dd>
+                </div>
+                <div>
+                    <dt>관심 분야</dt>
+                    <dd>Java · Spring Boot 백엔드, AI API 연동</dd>
+                </div>
+                <div>
+                    <dt>교육</dt>
+                    <dd>
+                        울산대학교 중국어중국학과 졸업<br>
+                        KH정보교육원 클라우드 네이티브 풀스택·DevOps 과정 수료 (2026.05 ~ 2026.12)
+                    </dd>
+                </div>
+            </dl>
+        </section>
+
+        <section id="skills" aria-labelledby="skills-title">
+            <h2 id="skills-title">기술 스택</h2>
+            <ul class="skills">
+                <li>Java</li>
+                <li>Spring Boot</li>
+                <li>Spring Data JPA</li>
+                <li>MySQL</li>
+                <li>Thymeleaf</li>
+                <li>JSP / Servlet</li>
+                <li>HTML / CSS / JavaScript</li>
+                <li>Git / GitHub</li>
+                <li>OpenRouter API</li>
+            </ul>
+        </section>
+
+        <section id="projects" aria-labelledby="projects-title">
+            <h2 id="projects-title">프로젝트</h2>
+
+            <article class="project">
+                <p class="project-meta">K-Digital Training 6인 팀 프로젝트 · 2026.11 · Spring Boot 4.1.2 · Java 21 · JPA · Thymeleaf</p>
+                <h3>mymatzip (마이맛집)</h3>
+                <p>
+                    부산 지역 맛집을 탐색하고 리뷰·찜을 관리하는 맛집 서비스입니다.
+                    팀 프로젝트에서 <strong>찜(Wishlist)</strong>, <strong>AI 맛집 추천</strong>,
+                    <strong>관리자 회원·신고 리뷰 관리</strong>를 맡았습니다.
+                </p>
+                <ul class="highlights">
+                    <li>주요 파일: <code>WishlistApiController</code>, <code>WishlistService</code>, <code>AiRecommendService</code>, <code>AiCandidateSelector</code>, <code>AdminService</code></li>
+                    <li>PR <a href="https://github.com/Laeva95/mymatzip/pull/7" target="_blank" rel="noopener noreferrer">#7</a> · <a href="https://github.com/Laeva95/mymatzip/pull/38" target="_blank" rel="noopener noreferrer">#38</a> · <a href="https://github.com/Laeva95/mymatzip/pull/84" target="_blank" rel="noopener noreferrer">#84</a> · <a href="https://github.com/Laeva95/mymatzip/pull/91" target="_blank" rel="noopener noreferrer">#91</a> · <a href="https://github.com/Laeva95/mymatzip/pull/94" target="_blank" rel="noopener noreferrer">#94</a> · <a href="https://github.com/Laeva95/mymatzip/pull/27" target="_blank" rel="noopener noreferrer">#27</a> · <a href="https://github.com/Laeva95/mymatzip/pull/44" target="_blank" rel="noopener noreferrer">#44</a> · <a href="https://github.com/Laeva95/mymatzip/pull/61" target="_blank" rel="noopener noreferrer">#61</a> (전부 머지)</li>
+                    <li>관련 테스트 8종: <code>AiCandidateSelectorTest</code>, <code>AiRecommendNPlusOneTest</code>, <code>AiRecommendParseTest</code>, <code>AiRecommendPromptTest</code>, <code>AiRecommendServiceTest</code>, <code>AiUsageLimiterTest</code>, <code>FreeModelGuardTest</code>, <code>WishlistHeartTest</code></li>
+                </ul>
+                <p class="links">
+                    <a href="https://github.com/e49r38in-lab/mymatzip" target="_blank" rel="noopener noreferrer">GitHub 저장소</a>
+                    <span class="note">원본: Laeva95/mymatzip · 현재 AWS 운영 중단(미운영)</span>
+                </p>
+            </article>
+
+            <article class="project">
+                <p class="project-meta">학원 팀 프로젝트 (5인) · 2026.09 ~ 2026.10 · Java · JSP/Servlet · MySQL · Apache Tomcat</p>
+                <h3>MovieBox</h3>
+                <p>
+                    영화 탐색부터 좌석 선택·예매까지 다루는 영화 예매 웹 서비스입니다.
+                    <strong>매점</strong>, <strong>공지사항</strong>, <strong>파일 업로드</strong>를 전담했습니다.
+                </p>
+                <ul class="highlights">
+                    <li>주요 경로: <code>src/main/java/store/</code>, <code>src/main/java/notice/</code>, <code>src/main/webapp/stores/</code>, <code>src/main/webapp/notices/</code></li>
+                    <li>PR <a href="https://github.com/Laeva95/MovieBox/pull/41" target="_blank" rel="noopener noreferrer">#41</a> · <a href="https://github.com/Laeva95/MovieBox/pull/51" target="_blank" rel="noopener noreferrer">#51</a> · <a href="https://github.com/Laeva95/MovieBox/pull/62" target="_blank" rel="noopener noreferrer">#62</a> · <a href="https://github.com/Laeva95/MovieBox/pull/67" target="_blank" rel="noopener noreferrer">#67</a> · <a href="https://github.com/Laeva95/MovieBox/pull/70" target="_blank" rel="noopener noreferrer">#70</a> · <a href="https://github.com/Laeva95/MovieBox/pull/25" target="_blank" rel="noopener noreferrer">#25</a> · <a href="https://github.com/Laeva95/MovieBox/pull/34" target="_blank" rel="noopener noreferrer">#34</a> (전부 머지, 총 15건)</li>
+                </ul>
+                <p class="links">
+                    <a href="http://moviebox.kro.kr/MovieBox/Index.jsp" target="_blank" rel="noopener noreferrer">데모 사이트</a>
+                    ·
+                    <a href="https://github.com/e49r38in-lab/MovieBox" target="_blank" rel="noopener noreferrer">GitHub 저장소</a>
+                    <span class="note">원본: Laeva95/MovieBox</span>
+                </p>
+            </article>
+
+            <article class="project">
+                <p class="project-meta">매일 1커밋 학습 기록 · 2026.12 ~</p>
+                <h3>TIL — Today I Learned</h3>
+                <p>
+                    정보처리기사, Java·Spring Boot, CS(네트워크·DB), TOEIC을 하루 하나씩 정리하는
+                    공부 기록 저장소입니다.
+                </p>
+                <p class="links">
+                    <a href="https://github.com/e49r38in-lab/TIL" target="_blank" rel="noopener noreferrer">GitHub 저장소</a>
+                </p>
+            </article>
+
+            <article class="project">
+                <p class="project-meta">Tistory · 매주 기록</p>
+                <h3>기술 블로그 — 크리에이티브 노트</h3>
+                <p>개발 중 겪은 문제와 해결 과정을 정리해 올립니다.</p>
+                <p class="links">
+                    <a href="https://gringang.tistory.com" target="_blank" rel="noopener noreferrer">gringang.tistory.com</a>
+                </p>
+            </article>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-title">
+            <h2 id="contact-title">연락처</h2>
+            <ul class="contact-list">
+                <li>Email: <a href="mailto:e49r38in@gmail.com">e49r38in@gmail.com</a></li>
+                <li>GitHub: <a href="https://github.com/e49r38in-lab" target="_blank" rel="noopener noreferrer">github.com/e49r38in-lab</a></li>
+                <li>Blog: <a href="https://gringang.tistory.com" target="_blank" rel="noopener noreferrer">gringang.tistory.com</a></li>
+            </ul>
+        </section>
     </main>
 
     <footer>
-        <p>© 2026 Salieo Miller · HTML Portfolio</p>
+        <p>© 2026 김지현 (Jihyun Kim)</p>
     </footer>
 
     <script src="script.js"></script>
