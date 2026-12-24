@@ -5,26 +5,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>김지현 (Jihyun Kim) | Backend Developer</title>
     <meta name="description" content="Java · Spring Boot 신입 백엔드 개발자 김지현(Jihyun Kim)의 1페이지 포트폴리오입니다.">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=editorial-1">
 </head>
 <body>
     <header class="site-header">
         <div class="inner">
-            <a class="brand" href="#top">김지현 <span>Jihyun Kim</span></a>
-            <nav aria-label="주요 섹션">
-                <a href="#about">소개</a>
-                <a href="#skills">기술</a>
-                <a href="#projects">프로젝트</a>
-                <a href="#writing">글쓰기</a>
-                <a href="#contact">연락처</a>
-            </nav>
+            <a class="brand" href="#top">SAEO <span>Jihyun Kim</span></a>
+            <nav aria-label="주요 섹션"><a href="#projects">프로젝트</a><a href="#writing">글쓰기</a><a href="#about">소개</a><a href="#skills">기술</a><a href="#contact">연락처</a></nav>
         </div>
     </header>
 
     <main id="top">
         <section class="hero" aria-labelledby="hero-title">
-            <p class="eyebrow">Backend Developer · Busan</p>
-            <h1 id="hero-title">김지현 <span class="en">Jihyun Kim</span></h1>
+            <div class="hero-main"><p class="eyebrow">Backend Developer · Busan</p>
+            <h1 id="hero-title">Jihyun<br>Kim<span class="en">김지현</span></h1>
             <p class="tagline">Java · Spring Boot · AI Integration — 신입 백엔드 개발자</p>
             <p class="hero-desc">
                 팀 프로젝트에서 찜 기능, AI 맛집 추천, 매점·공지사항 기능을 맡아 구현했습니다.
@@ -34,11 +28,87 @@
                 <li><a href="https://github.com/e49r38in-lab" target="_blank" rel="noopener noreferrer">GitHub</a></li>
                 <li><a href="https://gringang.tistory.com" target="_blank" rel="noopener noreferrer">기술 블로그</a></li>
                 <li><a href="mailto:e49r38in@gmail.com">이메일</a></li>
-            </ul>
+            </ul></div><aside class="hero-panel" aria-label="관심 분야"><p class="panel-label">My interests</p><p class="panel-title">Build.<br>Learn.<br>Write.</p><nav class="panel-index" aria-label="주요 활동"><a href="#projects">개발 프로젝트</a><a href="#skills">기술과 학습</a><a href="#writing">글쓰기와 인문학</a></nav></aside>
+        </section>
+
+        
+
+        
+
+        <section id="projects" aria-labelledby="projects-title">
+            <div class="section-heading"><h2 id="projects-title">Selected work</h2><p class="section-kicker">프로젝트</p></div>
+
+            <article class="project"><div class="project-cover"><p class="cover-type">Team project · Backend</p><h3>mymatzip (마이맛집)</h3><div class="cover-line" aria-hidden="true"></div></div><div class="project-content"><p class="project-meta">K-Digital Training 6인 팀 프로젝트 · 2026.11 · Spring Boot 4.1.2 · Java 21 · JPA · Thymeleaf</p>
+                <p>
+                    부산 지역 맛집을 탐색하고 리뷰·찜을 관리하는 맛집 서비스입니다.
+                    팀 프로젝트에서 <strong>찜(Wishlist)</strong>, <strong>AI 맛집 추천</strong>,
+                    <strong>관리자 회원·신고 리뷰 관리</strong>를 맡았습니다.
+                </p>
+                <ul class="highlights">
+                    <li>주요 파일: <code>WishlistApiController</code>, <code>WishlistService</code>, <code>AiRecommendService</code>, <code>AiCandidateSelector</code>, <code>AdminService</code></li>
+                    <li>PR <a href="https://github.com/Laeva95/mymatzip/pull/7" target="_blank" rel="noopener noreferrer">#7</a> · <a href="https://github.com/Laeva95/mymatzip/pull/38" target="_blank" rel="noopener noreferrer">#38</a> · <a href="https://github.com/Laeva95/mymatzip/pull/84" target="_blank" rel="noopener noreferrer">#84</a> · <a href="https://github.com/Laeva95/mymatzip/pull/91" target="_blank" rel="noopener noreferrer">#91</a> · <a href="https://github.com/Laeva95/mymatzip/pull/94" target="_blank" rel="noopener noreferrer">#94</a> · <a href="https://github.com/Laeva95/mymatzip/pull/27" target="_blank" rel="noopener noreferrer">#27</a> · <a href="https://github.com/Laeva95/mymatzip/pull/44" target="_blank" rel="noopener noreferrer">#44</a> · <a href="https://github.com/Laeva95/mymatzip/pull/61" target="_blank" rel="noopener noreferrer">#61</a> (전부 머지)</li>
+                    <li>관련 테스트 8종: <code>AiCandidateSelectorTest</code>, <code>AiRecommendNPlusOneTest</code>, <code>AiRecommendParseTest</code>, <code>AiRecommendPromptTest</code>, <code>AiRecommendServiceTest</code>, <code>AiUsageLimiterTest</code>, <code>FreeModelGuardTest</code>, <code>WishlistHeartTest</code></li>
+                </ul>
+                <p class="links">
+                    <a href="https://github.com/e49r38in-lab/mymatzip" target="_blank" rel="noopener noreferrer">GitHub 저장소</a>
+                    <span class="note">원본: Laeva95/mymatzip · 현재 AWS 운영 중단(미운영)</span>
+                </p>
+            </div></article>
+
+            <article class="project"><div class="project-cover"><p class="cover-type">Team project · Web</p><h3>MovieBox</h3><div class="cover-line" aria-hidden="true"></div></div><div class="project-content"><p class="project-meta">학원 팀 프로젝트 (5인) · 2026.09 ~ 2026.10 · Java · JSP/Servlet · MySQL · Apache Tomcat</p>
+                <p>
+                    영화 탐색부터 좌석 선택·예매까지 다루는 영화 예매 웹 서비스입니다.
+                    <strong>매점</strong>, <strong>공지사항</strong>, <strong>파일 업로드</strong>를 전담했습니다.
+                </p>
+                <ul class="highlights">
+                    <li>주요 경로: <code>src/main/java/store/</code>, <code>src/main/java/notice/</code>, <code>src/main/webapp/stores/</code>, <code>src/main/webapp/notices/</code></li>
+                    <li>PR <a href="https://github.com/Laeva95/MovieBox/pull/41" target="_blank" rel="noopener noreferrer">#41</a> · <a href="https://github.com/Laeva95/MovieBox/pull/51" target="_blank" rel="noopener noreferrer">#51</a> · <a href="https://github.com/Laeva95/MovieBox/pull/62" target="_blank" rel="noopener noreferrer">#62</a> · <a href="https://github.com/Laeva95/MovieBox/pull/67" target="_blank" rel="noopener noreferrer">#67</a> · <a href="https://github.com/Laeva95/MovieBox/pull/70" target="_blank" rel="noopener noreferrer">#70</a> · <a href="https://github.com/Laeva95/MovieBox/pull/25" target="_blank" rel="noopener noreferrer">#25</a> · <a href="https://github.com/Laeva95/MovieBox/pull/34" target="_blank" rel="noopener noreferrer">#34</a> (전부 머지, 총 14건)</li>
+                </ul>
+                <p class="links">
+                    <a href="http://moviebox.kro.kr/MovieBox/Index.jsp" target="_blank" rel="noopener noreferrer">데모 사이트</a>
+                    ·
+                    <a href="https://github.com/e49r38in-lab/MovieBox" target="_blank" rel="noopener noreferrer">GitHub 저장소</a>
+                    <span class="note">원본: Laeva95/MovieBox</span>
+                </p>
+            </div></article>
+
+            <article class="project"><div class="project-cover"><p class="cover-type">Learning archive</p><h3>TIL — Today I Learned</h3><div class="cover-line" aria-hidden="true"></div></div><div class="project-content"><p class="project-meta">매일 1커밋 학습 기록 · 2026.12 ~</p>
+                <p>
+                    정보처리기사, Java·Spring Boot, CS(네트워크·DB), TOEIC을 하루 하나씩 정리하는
+                    공부 기록 저장소입니다.
+                </p>
+                <p class="links">
+                    <a href="https://github.com/e49r38in-lab/TIL" target="_blank" rel="noopener noreferrer">GitHub 저장소</a>
+                </p>
+            </div></article>
+
+            <article class="project"><div class="project-cover"><p class="cover-type">Technical blog</p><h3>기술 블로그 — 크리에이티브 노트</h3><div class="cover-line" aria-hidden="true"></div></div><div class="project-content"><p class="project-meta">Tistory · 매주 기록</p>
+                <p>개발 중 겪은 문제와 해결 과정을 정리해 올립니다.</p>
+                <p class="links">
+                    <a href="https://gringang.tistory.com" target="_blank" rel="noopener noreferrer">gringang.tistory.com</a>
+                </p>
+            </div></article>
+        </section>
+
+        <section id="writing" aria-labelledby="writing-title">
+            <div class="section-heading"><h2 id="writing-title">Writing & Humanities</h2><p class="section-kicker">글쓰기와 인문학</p></div>
+            <p class="writing-intro">
+                기술을 이해하는 일과 사람을 이해하는 일에 함께 관심을 두고 있습니다.
+                언어와 글쓰기를 통해 관찰한 것을 정리하고, 생각을 명확하게 전달하는 연습을 합니다.
+            </p>
+
+            <article class="project"><div class="project-cover"><p class="cover-type">Brunchstory · Essay</p><h3>아무것도 하지 않는 연습</h3><div class="cover-line" aria-hidden="true"></div></div><div class="project-content"><p class="project-meta">Brunchstory · 에세이 · 작가명 안녕하새오</p>
+                <p>쉼과 명상, 자기 돌봄을 주제로 브런치북을 기획하고 있습니다. 일상과 감정을 글로 기록하며 인간의 경험과 표현을 탐구합니다.</p>
+                <p class="links">
+                    <a href="https://brunch.co.kr/@a46f8f958eb0428" target="_blank" rel="noopener noreferrer">브런치스토리 작가 페이지</a>
+                    ·
+                    <a href="https://brunch.co.kr/@a46f8f958eb0428/187" target="_blank" rel="noopener noreferrer">글 읽기</a>
+                </p>
+            </div></article>
         </section>
 
         <section id="about" aria-labelledby="about-title">
-            <h2 id="about-title">소개</h2>
+            <div class="section-heading"><h2 id="about-title">About me</h2><p class="section-kicker">소개</p></div><div class="about-layout">
             <p>
                 백엔드 개발자로 취업을 준비하고 있습니다. 학원 팀 프로젝트에서 Spring Boot 기반
                 맛집 서비스의 찜·AI 추천·관리자 기능을, Java 웹 프로젝트에서 매점·공지사항·파일 업로드를 맡았습니다.
@@ -64,11 +134,10 @@
                         KH정보교육원 클라우드 네이티브 풀스택·DevOps 과정 수료 (2026.05 ~ 2026.12)
                     </dd>
                 </div>
-            </dl>
+            </dl></div>
         </section>
-
-        <section id="skills" aria-labelledby="skills-title">
-            <h2 id="skills-title">기술 스택</h2>
+<section id="skills" aria-labelledby="skills-title">
+            <div class="section-heading"><h2 id="skills-title">Technical skills</h2><p class="section-kicker">기술 스택</p></div>
             <ul class="skills">
                 <li>Java</li>
                 <li>Spring Boot</li>
@@ -81,91 +150,8 @@
                 <li>OpenRouter API</li>
             </ul>
         </section>
-
-        <section id="projects" aria-labelledby="projects-title">
-            <h2 id="projects-title">프로젝트</h2>
-
-            <article class="project">
-                <p class="project-meta">K-Digital Training 6인 팀 프로젝트 · 2026.11 · Spring Boot 4.1.2 · Java 21 · JPA · Thymeleaf</p>
-                <h3>mymatzip (마이맛집)</h3>
-                <p>
-                    부산 지역 맛집을 탐색하고 리뷰·찜을 관리하는 맛집 서비스입니다.
-                    팀 프로젝트에서 <strong>찜(Wishlist)</strong>, <strong>AI 맛집 추천</strong>,
-                    <strong>관리자 회원·신고 리뷰 관리</strong>를 맡았습니다.
-                </p>
-                <ul class="highlights">
-                    <li>주요 파일: <code>WishlistApiController</code>, <code>WishlistService</code>, <code>AiRecommendService</code>, <code>AiCandidateSelector</code>, <code>AdminService</code></li>
-                    <li>PR <a href="https://github.com/Laeva95/mymatzip/pull/7" target="_blank" rel="noopener noreferrer">#7</a> · <a href="https://github.com/Laeva95/mymatzip/pull/38" target="_blank" rel="noopener noreferrer">#38</a> · <a href="https://github.com/Laeva95/mymatzip/pull/84" target="_blank" rel="noopener noreferrer">#84</a> · <a href="https://github.com/Laeva95/mymatzip/pull/91" target="_blank" rel="noopener noreferrer">#91</a> · <a href="https://github.com/Laeva95/mymatzip/pull/94" target="_blank" rel="noopener noreferrer">#94</a> · <a href="https://github.com/Laeva95/mymatzip/pull/27" target="_blank" rel="noopener noreferrer">#27</a> · <a href="https://github.com/Laeva95/mymatzip/pull/44" target="_blank" rel="noopener noreferrer">#44</a> · <a href="https://github.com/Laeva95/mymatzip/pull/61" target="_blank" rel="noopener noreferrer">#61</a> (전부 머지)</li>
-                    <li>관련 테스트 8종: <code>AiCandidateSelectorTest</code>, <code>AiRecommendNPlusOneTest</code>, <code>AiRecommendParseTest</code>, <code>AiRecommendPromptTest</code>, <code>AiRecommendServiceTest</code>, <code>AiUsageLimiterTest</code>, <code>FreeModelGuardTest</code>, <code>WishlistHeartTest</code></li>
-                </ul>
-                <p class="links">
-                    <a href="https://github.com/e49r38in-lab/mymatzip" target="_blank" rel="noopener noreferrer">GitHub 저장소</a>
-                    <span class="note">원본: Laeva95/mymatzip · 현재 AWS 운영 중단(미운영)</span>
-                </p>
-            </article>
-
-            <article class="project">
-                <p class="project-meta">학원 팀 프로젝트 (5인) · 2026.09 ~ 2026.10 · Java · JSP/Servlet · MySQL · Apache Tomcat</p>
-                <h3>MovieBox</h3>
-                <p>
-                    영화 탐색부터 좌석 선택·예매까지 다루는 영화 예매 웹 서비스입니다.
-                    <strong>매점</strong>, <strong>공지사항</strong>, <strong>파일 업로드</strong>를 전담했습니다.
-                </p>
-                <ul class="highlights">
-                    <li>주요 경로: <code>src/main/java/store/</code>, <code>src/main/java/notice/</code>, <code>src/main/webapp/stores/</code>, <code>src/main/webapp/notices/</code></li>
-                    <li>PR <a href="https://github.com/Laeva95/MovieBox/pull/41" target="_blank" rel="noopener noreferrer">#41</a> · <a href="https://github.com/Laeva95/MovieBox/pull/51" target="_blank" rel="noopener noreferrer">#51</a> · <a href="https://github.com/Laeva95/MovieBox/pull/62" target="_blank" rel="noopener noreferrer">#62</a> · <a href="https://github.com/Laeva95/MovieBox/pull/67" target="_blank" rel="noopener noreferrer">#67</a> · <a href="https://github.com/Laeva95/MovieBox/pull/70" target="_blank" rel="noopener noreferrer">#70</a> · <a href="https://github.com/Laeva95/MovieBox/pull/25" target="_blank" rel="noopener noreferrer">#25</a> · <a href="https://github.com/Laeva95/MovieBox/pull/34" target="_blank" rel="noopener noreferrer">#34</a> (전부 머지, 총 14건)</li>
-                </ul>
-                <p class="links">
-                    <a href="http://moviebox.kro.kr/MovieBox/Index.jsp" target="_blank" rel="noopener noreferrer">데모 사이트</a>
-                    ·
-                    <a href="https://github.com/e49r38in-lab/MovieBox" target="_blank" rel="noopener noreferrer">GitHub 저장소</a>
-                    <span class="note">원본: Laeva95/MovieBox</span>
-                </p>
-            </article>
-
-            <article class="project">
-                <p class="project-meta">매일 1커밋 학습 기록 · 2026.12 ~</p>
-                <h3>TIL — Today I Learned</h3>
-                <p>
-                    정보처리기사, Java·Spring Boot, CS(네트워크·DB), TOEIC을 하루 하나씩 정리하는
-                    공부 기록 저장소입니다.
-                </p>
-                <p class="links">
-                    <a href="https://github.com/e49r38in-lab/TIL" target="_blank" rel="noopener noreferrer">GitHub 저장소</a>
-                </p>
-            </article>
-
-            <article class="project">
-                <p class="project-meta">Tistory · 매주 기록</p>
-                <h3>기술 블로그 — 크리에이티브 노트</h3>
-                <p>개발 중 겪은 문제와 해결 과정을 정리해 올립니다.</p>
-                <p class="links">
-                    <a href="https://gringang.tistory.com" target="_blank" rel="noopener noreferrer">gringang.tistory.com</a>
-                </p>
-            </article>
-        </section>
-
-        <section id="writing" aria-labelledby="writing-title">
-            <h2 id="writing-title">글쓰기와 인문학 <span class="en">Writing &amp; Humanities</span></h2>
-            <p>
-                기술을 이해하는 일과 사람을 이해하는 일에 함께 관심을 두고 있습니다.
-                언어와 글쓰기를 통해 관찰한 것을 정리하고, 생각을 명확하게 전달하는 연습을 합니다.
-            </p>
-
-            <article class="project">
-                <p class="project-meta">Brunchstory · 에세이 · 작가명 안녕하새오</p>
-                <h3>아무것도 하지 않는 연습</h3>
-                <p>쉼과 명상, 자기 돌봄을 주제로 브런치북을 기획하고 있습니다. 일상과 감정을 글로 기록하며 인간의 경험과 표현을 탐구합니다.</p>
-                <p class="links">
-                    <a href="https://brunch.co.kr/@a46f8f958eb0428" target="_blank" rel="noopener noreferrer">브런치스토리 작가 페이지</a>
-                    ·
-                    <a href="https://brunch.co.kr/@a46f8f958eb0428/187" target="_blank" rel="noopener noreferrer">글 읽기</a>
-                </p>
-            </article>
-        </section>
-
-        <section id="contact" aria-labelledby="contact-title">
-            <h2 id="contact-title">연락처</h2>
+<section id="contact" aria-labelledby="contact-title">
+            <div class="section-heading"><h2 id="contact-title">Get in touch</h2><p class="section-kicker">연락처</p></div>
             <ul class="contact-list">
                 <li>Email: <a href="mailto:e49r38in@gmail.com">e49r38in@gmail.com</a></li>
                 <li>GitHub: <a href="https://github.com/e49r38in-lab" target="_blank" rel="noopener noreferrer">github.com/e49r38in-lab</a></li>
