@@ -93,3 +93,14 @@ a.project-cover:hover{text-decoration:none;outline:1px solid var(--olive);outlin
 
 .lang-list{padding:0;margin:0 0 34px;max-width:760px}.lang-list>div{display:grid;grid-template-columns:80px minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.lang-list dt{color:var(--olive);font-size:13px;font-weight:650}.lang-list dd{margin:0;font-size:15px;color:var(--ink)}
 .bb-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px 26px}.bb-card{min-width:0}.bb-link{display:flex;flex-direction:column;text-decoration:none;color:var(--ink)}.bb-link:hover{text-decoration:none}.bb-cover{display:block;background:#e8e9e4;border:1px solid var(--line);padding:8px;margin-bottom:14px}.bb-cover img{display:block;width:100%;height:auto}.bb-link:hover .bb-cover{outline:1px solid var(--olive);outline-offset:3px}.bb-day{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--olive);margin-bottom:4px}.bb-title{font:600 17px/1.5 var(--sans);letter-spacing:-.03em;color:var(--ink)}.bb-link:hover .bb-title{text-decoration:underline;text-underline-offset:4px}.bb-sub{margin-top:6px;font-size:13px;line-height:1.65;color:var(--muted)}.bb-lead{max-width:700px;margin:0 0 28px;color:var(--muted);font-size:15px}@media(max-width:900px){.bb-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:560px){.bb-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}}
+
+/* project card thumbnails — real screenshots (2026-12-30) */
+#projects .project-cover{justify-content:flex-start;padding:16px 16px 22px}
+.cover-shot{margin:0;display:block;aspect-ratio:16/10;overflow:hidden;background:#fff;border:1px solid rgba(36,40,35,.16);box-shadow:6px 7px 0 rgba(36,40,35,.10);position:relative;z-index:1}
+.cover-shot img{display:block;width:100%;height:100%;object-fit:cover}
+.cover-caption{display:block;padding:20px 8px 0}
+#projects .project-cover .cover-caption h3{margin:9px 0 0;word-break:keep-all}
+#projects .project-cover .cover-caption .cover-line{margin:14px 0 0}
+#projects .project-cover:hover .cover-shot{box-shadow:6px 7px 0 rgba(36,40,35,.18)}
+@media(max-width:820px){.cover-caption{padding:16px 4px 0}}
+@media(max-width:560px){#projects .project-cover{padding:14px 14px 20px}.cover-caption{padding:16px 4px 0}}
